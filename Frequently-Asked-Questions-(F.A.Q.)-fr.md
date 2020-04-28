@@ -1,1 +1,1 @@
-# Foire Aux Questions (F.A.Q)
+## Foire Aux Questions (F.A.Q)
