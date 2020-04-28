@@ -1,1 +1,1 @@
-# Guide sur le mappage des touches (NAOMI et AtomisWave)
+## Guide sur le mappage des touches (NAOMI et AtomisWave)
