@@ -10,8 +10,10 @@ traduit par ToshiRaw pour aider les utilisateurs fr à prendre en main l'émulat
 
 ## Flycast c'est quoi ?
 
-Flycast est un émulateur des machines SEGA Dreamcast, NAOMI et AtomisWave. c'est un fork de Reicast, développé par Flyinghead.  
-Ce guide se concentre exclusivement sur la version autonome de Flycast, il n'a aucun rapport avec le "noyau Retroarch pour Flycast".  
+Flycast est un émulateur des machines SEGA Dreamcast, NAOMI et AtomisWave.  
+C'est un fork de Reicast, développé par Flyinghead.  
+Ce guide se concentre exclusivement sur la version autonome de Flycast;  
+il n'a aucun rapport avec le "noyau Retroarch pour Flycast".  
 (malgré cela, la plupart des informations peuvent s'y appliquer car basées sur le même émulateur).
 
 
