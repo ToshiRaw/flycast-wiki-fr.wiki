@@ -3,7 +3,7 @@
 
 ## Qu'est-ce que c'est ?
 
-Ceci est la traduction Française du [unofficial (for now) wiki/guide](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Frequently-Asked-Questions-(F.A.Q.)) , rédigé par **TheArcadeStriker**;  
+Ceci est la traduction Française du [unofficial (for now) wiki/guide](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Frequently-Asked-Questions-(F.A.Q.)) rédigé par **TheArcadeStriker**;  
 puis traduit par **ToshiRaw** pour aider les utilisateurs fr à prendre en main l'émulateur Flycast.
 
 
