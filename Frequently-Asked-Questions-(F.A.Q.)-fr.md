@@ -42,25 +42,29 @@ Il ne fonctionne pas avec les jeux SEGA NAOMI 2, Hikaru, ou SEGA System SP.
  
 ## Supporte t'il les lignes de commandes ?
 
-Il peut lancer les jeux avec un glissé-déposé sur le fichier .exe, en utilisant un fichier batch, ou avec des lignes de commandes.  
+Flycast peut lancer les jeux  
+* par glissé-déposé sur le fichier .exe, 
+* à l'aide d'un fichier batch, 
+* ou bien avec des lignes de commandes.  
 
-Par exemple: si vous possédez une ROM 'Marvel VS. Capcom 2' à la racine du dossier Flycast, ainsi qu'un fichier flycast.exe;  
-alors vous tapez 'flycast.exe mvsc2.zip' en ligne de commande et flycast devrait se lancer en démarrant 'Marvel VS Capcom 2'.  
-(sous réserve que vous ayez le BIOS NAOMI installé).
+Par exemple:  
+ Si vous possédez une ROM 'Marvel VS. Capcom 2' à la racine du dossier Flycast, ainsi qu'un fichier flycast.exe;  
+ tapez 'flycast.exe mvsc2.zip' en ligne de commande et flycast devrait se lancer en démarrant 'Marvel VS Capcom 2'.  
+ (sous réserve que vous ayez le BIOS NAOMI installé).
 
-Dans tous les cas il est recommandé de vérifier sur [cette page](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Configuration-files-and-command-line-parameters#launching-game-from-command-linebatch) pour plus d'informations à propos de l'utilisation des lignes de commandes pour paramétrer le lancement des jeux;  
-ainsi que faire des choses comme "démarrer l'émulateur en plein-écran" et/ou activer certains paramètres.
+Dans tous les cas il est recommandé de vérifier sur [cette page](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Configuration-files-and-command-line-parameters#launching-game-from-command-linebatch) pour plus d'informations à propos des lignes de commandes;  
+et sur d'autres actions telles que "démarrer l'émulateur en plein-écran" et/ou activer certains paramètres.
 
 
 
 ## Comment puis-je mettre l'émulateur en plein-écran ?
 
 Il suffit de taper la combinaison de touches 'Alt+Entré',  
-(notez que si vous fermez l'émulateur en plein-écran, le prochain démarrage se fera aussi en plein-écran).
+(Si vous fermez l'émulateur en plein-écran, le prochain démarrage se fera aussi en plein-écran).
 
 
 
 ## Peut-il se connecter en-ligne ?
 
-Si la plupart des jeux ne sont pas compatibles avec; les [Serveurs Dreamcast en Live](https://www.dreamcastlive.net/games) sont supportés par flycast;  
+Malgré l'absence de compatibilité de la plupart des jeux, les [Serveurs Dreamcast en Live](https://www.dreamcastlive.net/games) sont supportés par flycast;  
 l'émulateur est automatiquement configuré pour utiliser ces serveurs lives (Dreamcast Live Servers).
