@@ -18,7 +18,7 @@ il n'a aucun rapport avec le "noyau Retroarch pour Flycast".
 
 
 
-## Version autonome ? il semblait que c'était exclusivement un noyaux Libretro/Retroarch ?!
+## Version autonome ? n'est-ce-pas un noyau exclusivement Libretro/Retroarch ?!
 
 Comme on peut le voir sur [le dépôt de Flyinghead pour Flycast](https://github.com/flyinghead/flycast),  
 il y existe un "buildbot" qui compile les builds pour Android, Mac OSX, Ubuntu et Windows X64;  
@@ -38,24 +38,24 @@ Flycast est compatible avec les formats de jeux suivants:
 
 ## Ce que flycast ne fait PAS tourner ?
 
-Il ne fonctionne pas avec les jeux SEGA NAOMI 2, Hikaru, ou SEGA System SP.
+Il ne fonctionne PAS avec les jeux SEGA NAOMI 2, Hikaru, ou SEGA System SP.
 
 
  
 ## Supporte t'il les lignes de commandes ?
 
-Flycast peut lancer les jeux  
+Flycast peut lancer les jeux de divers façons:  
 * par glissé-déposé sur le fichier .exe, 
 * à l'aide d'un fichier batch, 
 * ou bien avec des lignes de commandes.  
 
 Par exemple:  
- Si vous possédez une ROM 'Marvel VS. Capcom 2' à la racine du dossier Flycast, ainsi qu'un fichier flycast.exe;  
- tapez 'flycast.exe mvsc2.zip' en ligne de commande et flycast devrait se lancer en démarrant 'Marvel VS Capcom 2'.  
+ Vous possédez une ROM 'Marvel VS. Capcom 2' à la racine du dossier Flycast, ainsi qu'un fichier flycast.exe;  
+ tapez la commande 'flycast.exe mvsc2.zip' et Flycast devrait démarrer puis lancer 'Marvel VS Capcom 2'.  
  (sous réserve que vous ayez le BIOS NAOMI installé).
 
-Dans tous les cas il est recommandé de vérifier sur [cette page](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Configuration-files-and-command-line-parameters#launching-game-from-command-linebatch) pour plus d'informations à propos des lignes de commandes;  
-et sur d'autres actions telles que "démarrer l'émulateur en plein-écran" et/ou activer certains paramètres.
+Dans tous les cas il est recommandé de vérifier sur [cette page](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Configuration-files-and-command-line-parameters#launching-game-from-command-linebatch) pour plus d'informations à ce propos;  
+d'autres actions telles que "démarrer en plein-écran" et/ou activer certains paramètres sont possibles.
 
 
 
