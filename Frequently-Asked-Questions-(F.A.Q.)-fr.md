@@ -68,6 +68,5 @@ Il suffit de taper la combinaison de touches '**Alt+Entré**',
 
 ## Peut-il se connecter en-ligne ?
 
-Malgré l'absence de compatibilité de la plupart des jeux,  
-les [Serveurs Dreamcast en Live](https://www.dreamcastlive.net/games) **sont supportés** par Flycast;  
+Malgré l'absence de compatibilité de la plupart des jeux, les [Serveurs Dreamcast Live](https://www.dreamcastlive.net/games) **sont supportés** par Flycast;  
 l'émulateur est automatiquement configuré pour utiliser ces serveurs lives (Dreamcast Live Servers).
