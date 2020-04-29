@@ -50,7 +50,7 @@ Flycast peut lancer les jeux de divers façons:
 * ou bien avec des lignes de commandes.  
 
 Par exemple:  
- Vous possédez une ROM 'Marvel VS. Capcom 2' à la racine du dossier Flycast, ainsi que votre flycast.exe;  
+ Vous possédez une ROM 'Marvel VS. Capcom 2' à la racine du dossier Flycast, avec votre flycast.exe;  
  tapez la commande 'flycast.exe mvsc2.zip', Flycast devrait démarrer puis lancer 'Marvel VS Capcom 2'.  
  (sous réserve que vous ayez le BIOS NAOMI installé).
 
