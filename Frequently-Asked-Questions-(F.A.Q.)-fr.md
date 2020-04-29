@@ -13,12 +13,12 @@ puis traduit par **ToshiRaw** pour aider les utilisateurs fr à prendre en main 
 Flycast est un émulateur des machines **SEGA Dreamcast**, **NAOMI** et **AtomisWave**.  
 C'est un fork de **Reicast**; il est développé par **Flyinghead**.  
 Ce guide se concentre **exclusivement** sur **la version autonome de Flycast**;  
-il n'a aucun rapport avec le "noyau Retroarch pour Flycast".  
+il n'a **aucun rapport avec le noyau Retroarch pour Flycast**.  
 (malgré cela, la plupart des informations peuvent s'y appliquer car basées sur le même émulateur).
 
 
 
-## Version Autonome ? n'est-ce-pas un noyau exclusivement Libretro/Retroarch ?!
+## Version Autonome ? n'est-ce-pas exclusivement Libretro/Retroarch ?!
 
 Comme on peut le voir sur [le dépôt de Flyinghead pour Flycast](https://github.com/flyinghead/flycast),  
 il y existe un "buildbot" qui compile les builds pour Android, Mac OSX, Ubuntu et Windows X64;  
@@ -47,7 +47,7 @@ Il ne fonctionne **PAS** avec les jeux **SEGA NAOMI 2**, **Hikaru**, ou **SEGA S
 Flycast peut lancer les jeux de divers façons:  
 * par glissé-déposé sur le fichier .exe, 
 * à l'aide d'un fichier batch, 
-* ou bien avec des lignes de commandes.  
+* ou bien **avec des lignes de commandes**.  
 
 Par exemple:  
  Vous possédez une ROM 'Marvel VS. Capcom 2' à la racine du dossier Flycast, avec votre flycast.exe;  
