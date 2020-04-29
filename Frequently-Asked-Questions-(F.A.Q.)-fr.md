@@ -18,10 +18,10 @@ il n'a **aucun rapport avec le noyau Retroarch pour Flycast**.
 
 
 
-## Version Autonome ? n'est-ce-pas exclusivement Libretro/Retroarch ?!
+## Version Autonome? n'est-il pas exclusivement Libretro/Retroarch?!
 
 Comme on peut le voir sur [le dépôt de Flyinghead pour Flycast](https://github.com/flyinghead/flycast),  
-il y existe un "buildbot" qui compile les builds pour Android, Mac OSX, Ubuntu et Windows X64;  
+il y existe un "buildbot" qui compile les builds pour **Android**, **Mac OSX**, **Ubuntu** et **Windows X64**;  
 ces derniers peuvent être utilisés sans aucun lien avec Retroarch.  
 
 
