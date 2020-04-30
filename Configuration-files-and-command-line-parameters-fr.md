@@ -1,7 +1,7 @@
 ## Fichiers de configurations et paramètres en lignes de commandes  
 
 
-## Fichier de configuration principale (emu.cfg)
+### Fichier de configuration principale (emu.cfg)
 Le fichier principal où sont rédigés la plupart des paramètres de Flycast se nomme "emu.cfg";  
 et se situe à la racine du dossier flycast.
 
@@ -69,11 +69,13 @@ Voici quelques exemples:
 
 * `flycast.exe "C:\Emulators\flycast\games\dreamcast\Dennou Senki - Virtual-On - Oratorio Tangram (Japan)\Dennou Senki - Virtual-On - Oratorio Tangram (Japan).gdi"`  
 	* => flycast.exe + chemin d'accès COMPLET vers le jeu  
-		* (aussi absurde que paraisse la longueur de la commande, cela fonctionne; notez que le chemin du jeu est à mettre entre guillemets).
+		* (aussi absurde que paraisse la longueur de la commande, cela fonctionne);  
+		* (notez que le chemin du jeu est à mettre entre guillemets).
 
 * `"C:\Emulators\flycast\flycast.exe" "C:\mvsc2.zip"`  
 	* => Chemin d'accès COMPLET de flycast.exe + chemin d'accès du jeu  
-		* (chemin du jeu qui dans cet exemple se situe à la racine de C:\ ; notez que le chemin du jeu est à mettre entre guillemets).  
+		* (chemin du jeu qui dans cet exemple se situe à la racine de C:\ );  
+		* (notez que le chemin du jeu est à mettre entre guillemets).  
 
 * `C:\Emulators\flycast\flycast.exe C:\mvsc2.zip`  
 	* => Chemin d'accès COMPLET de flycast.exe + chemin d'accès du jeu  
@@ -84,7 +86,7 @@ Voici quelques exemples:
 Dans tous les cas si le chemin d'accès contient un dossier, ou si le nom du jeu possède des espaces,  
 vous devriez mettre ces chemins (relatif ou littéral) entre guillemets;  
 et si votre chargement via ligne de commande ne fonctionne pas,  
-entourez le de guillemets même si celui-ci semble ne contenir aucun d'espace.  
+entourez le de guillemets même si celui-ci semble ne contenir aucun espace.  
 
 
 ### Utilisation des paramètres dans les lignes de commandes
